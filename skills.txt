@@ -1,1 +1,1 @@
-C++, HTML, CSS, JavaScript, Git
+C++, HTML, CSS, JavaScript, Git, SQL
